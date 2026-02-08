@@ -1,0 +1,302 @@
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>Pixel Valentine 2026</title>
+<!-- External Resources -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://code.iconify.design/3/3.1.1/iconify.min.js"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect">
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect">
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;family=VT323&amp;display=swap" rel="stylesheet">
+<style>
+        /* Custom Font Definitions */
+        .font-pixel-title {
+            font-family: 'Press Start 2P', cursive;
+        }
+        .font-pixel-body {
+            font-family: 'VT323', monospace;
+        }
+
+        /* Hide Scrollbar */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+        .animate-float {
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+        .animate-blink {
+            animation: blink 1s step-end infinite;
+        }
+
+        @keyframes shake {
+            0% { transform: translate(1px, 1px) rotate(0deg); }
+            10% { transform: translate(-1px, -2px) rotate(-1deg); }
+            20% { transform: translate(-3px, 0px) rotate(1deg); }
+            30% { transform: translate(3px, 2px) rotate(0deg); }
+            40% { transform: translate(1px, -1px) rotate(1deg); }
+            50% { transform: translate(-1px, 2px) rotate(-1deg); }
+            60% { transform: translate(-3px, 1px) rotate(0deg); }
+            70% { transform: translate(3px, 1px) rotate(-1deg); }
+            80% { transform: translate(-1px, -1px) rotate(1deg); }
+            90% { transform: translate(1px, 2px) rotate(0deg); }
+            100% { transform: translate(1px, -2px) rotate(-1deg); }
+        }
+        .animate-shake {
+            animation: shake 0.5s;
+        }
+
+        /* Pixel Art Background Pattern */
+        .pixel-bg {
+            background-color: #2D1B36;
+            background-image: radial-gradient(#4B2C5E 15%, transparent 16%),
+            radial-gradient(#4B2C5E 15%, transparent 16%);
+            background-size: 20px 20px;
+            background-position: 0 0, 10px 10px;
+        }
+
+        /* Cursor Customization */
+        body {
+            cursor: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="%23FF85A2" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>'), auto;
+        }
+    </style>
+</head>
+<body class="bg-[#2D1B36] text-white font-pixel-body hide-scrollbar overflow-x-hidden min-h-screen">
+<!-- Audio Control (Fixed) -->
+<div class="fixed bottom-6 right-6 z-50">
+<button class="bg-[#4B2C5E] border-4 border-[#FF85A2] p-3 text-[#FF85A2] hover:bg-[#D08CFF] hover:text-white hover:border-white transition-colors duration-200" id="audio-btn">
+<span class="iconify w-8 h-8" data-icon="pixelarticons:music"></span>
+</button>
+</div>
+<!-- Main Container -->
+<main class="w-full max-w-[1200px] mx-auto min-h-screen relative shadow-2xl overflow-hidden">
+<!-- SECTION 1: HERO / LANDING -->
+<section class="h-screen w-full flex flex-col items-center justify-center relative pixel-bg border-x-4 border-[#4B2C5E]" id="section-hero">
+<!-- Decorative Stars (Absolute) -->
+<div class="absolute top-10 left-20 text-[#FF85A2] opacity-50"><span class="iconify w-6 h-6" data-icon="pixelarticons:chart-bar"></span></div>
+<div class="absolute top-1/4 right-32 text-[#D08CFF] opacity-70"><span class="iconify w-4 h-4" data-icon="pixelarticons:minus"></span></div>
+<div class="absolute bottom-20 left-1/4 text-[#FFC2D1]"><span class="iconify w-8 h-8" data-icon="pixelarticons:chess"></span></div>
+<!-- Floating Heart -->
+<div class="animate-float mb-12">
+<span class="iconify text-[#FF85A2] w-32 h-32 drop-shadow-[4px_4px_0_rgba(0,0,0,0.5)]" data-icon="pixelarticons:heart"></span>
+</div>
+<!-- Start Button -->
+<button class="font-pixel-title text-xl bg-[#4B2C5E] border-4 border-white border-b-8 px-10 py-4 hover:bg-[#D08CFF] hover:border-[#2D1B36] hover:translate-y-1 hover:border-b-4 transition-all duration-100 uppercase tracking-widest shadow-xl" id="start-btn">
+                Start Game
+            </button>
+<p class="mt-4 text-[#FFC2D1] text-2xl tracking-widest animate-pulse">PRESS START</p>
+</section>
+<!-- SECTION 2: PROPOSAL (Initially Hidden) -->
+<section class="h-screen w-full flex flex-col items-center justify-center relative bg-[#4B2C5E] border-x-4 border-[#2D1B36] hidden" id="section-proposal">
+<div class="text-center space-y-12 z-10 p-8 border-4 border-[#2D1B36] bg-[#2D1B36]/80 backdrop-blur-sm shadow-[8px_8px_0_#000]">
+<!-- Question -->
+<h1 class="font-pixel-title text-[#FFFFFF] text-2xl md:text-3xl lg:text-4xl leading-relaxed max-w-2xl drop-shadow-md">
+                    Will you be my valentine?
+                </h1>
+<!-- Buttons Area -->
+<div class="flex flex-col md:flex-row items-center justify-center gap-8 relative">
+<!-- Yes Button -->
+<button class="group relative font-pixel-title text-sm md:text-base bg-[#FF85A2] text-[#2D1B36] border-4 border-[#FFFFFF] border-b-8 px-8 py-4 hover:bg-[#D08CFF] hover:text-white hover:border-b-4 hover:translate-y-1 transition-all duration-100" id="yes-btn">
+<span class="flex items-center gap-2">
+<span class="iconify" data-icon="pixelarticons:heart"></span> YES
+                        </span>
+</button>
+<!-- No Button -->
+<button class="font-pixel-title text-sm md:text-base bg-[#4B2C5E] text-white border-4 border-[#2D1B36] border-b-8 px-8 py-4 hover:bg-[#D08CFF] hover:border-white hover:border-b-4 hover:translate-y-1 transition-all duration-100" id="no-btn">
+                        NO
+                    </button>
+<!-- Popup Sticker Container -->
+<div class="absolute -top-32 right-[-20px] hidden z-50" id="retry-sticker">
+<div class="bg-[#FFAB91] border-4 border-black p-4 shadow-[8px_8px_0_rgba(0,0,0,0.5)] transform rotate-12">
+<img alt="Cute crying pixel character" class="w-24 h-24 mb-2 mx-auto" id="img-sticker-01" src="https://mockitt.com/agent-py/media/generated_images/2026-02-08/a8e605f920974e4c8a46ba94407bdcdb.jpg">
+<p class="font-pixel-title text-xs text-black text-center uppercase">Try Again!</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Background Elements -->
+<div class="absolute inset-0 bg-[url('https://api.iconify.design/pixelarticons/heart.svg?color=%235e3875&amp;width=24')] opacity-10"></div>
+</section>
+<!-- SECTION 3: CELEBRATION (Initially Hidden) -->
+<section class="min-h-screen w-full flex flex-col items-center py-16 px-4 bg-[#2D1B36] relative border-x-4 border-[#4B2C5E] hidden" id="section-celebration">
+<!-- Top Photo -->
+<div class="w-full flex justify-center mb-12">
+<div class="relative w-48 h-48 md:w-64 md:h-64 bg-[#4B2C5E] border-4 border-[#FF85A2] p-2 shadow-[8px_8px_0_#000]">
+<img alt="Couple pixel portrait" class="w-full h-full object-cover rendering-pixelated filter contrast-125" id="img-main-02" src="images/tambay.jpg">
+<div class="absolute -bottom-4 -right-4 bg-[#FF85A2] border-2 border-white px-2 py-1 font-pixel-title text-xs text-[#2D1B36]">
+                        Wifey &amp; Me
+                    </div>
+</div>
+</div>
+<!-- RPG Letter Box -->
+<div class="w-full max-w-3xl bg-[#4B2C5E]/90 border-4 border-double border-white p-6 md:p-10 mb-16 relative shadow-2xl">
+<!-- Title -->
+<div class="absolute -top-5 left-8 bg-[#D08CFF] border-2 border-white px-4 py-1 text-[#2D1B36] font-pixel-title text-xs">
+                    MESSAGE RECEIVED
+                </div>
+<!-- Letter Content -->
+<div class="font-pixel-body text-[#FFC2D1] text-xl md:text-2xl leading-loose tracking-wide">
+<p class="mb-4">Dear Wifey<p>
+<p class="mb-4">I just want to let you know that I will always be yours completely, endlessly, and without a single doubt. Every beat of my heart whispers your name, and every breath I take feels like a promise to stand by you through every sunrise and storm. You've woven yourself into the very fabric of my soul, and there's no unraveling that. I'm writing this because words on a page can't fully capture it, but they come closer than silence ever could. I love you more than yesterday, and less than tomorrow, but right now, in this moment, it's everything.
+
+Do you realize how grateful I am to have you? Not just to have you in my life, but to be loved by you the kind of love that heals wounds I didn't even know were there. You've given me a reason to smile on the darkest days, a hand to hold when the world feels too heavy, and a future I never dared to dream of. Seven months, twenty-three days That's 33 weeks and 6 days, or exactly 237 calendar days since our worlds collided. Each one has been a gift, a treasure etched into my memory. From that first spark to now, you've turned fleeting moments into forever memories. How did I get so lucky? Thank you for choosing me, for seeing the person I could be when I was blind to myself.
+
+I hope we can stay together forever, until eternity claims us both. I want to grow old with you, Wifey when i'm watching your hair turn gray or silver while mines grays, holding hands as we walk slow paths lined with rusty sharing quiet evenings where we don't need words because our eyes say it all. Let's build a future brick by brick a home filled with our inside jokes, adventures that leave us breathless, and dreams we chase hand in hand. I see us traveling to places we've only whispered about, cooking messy dinners that end in kisses, and facing every challenge as a team. You're not just my love,you're my partner, my compass, my home.
+
+Before you, I was so lost, so utterly drained. Life felt like an endless gray fog, monochrome and suffocating. I didn't plan for a future because, honestly, I didn't see one worth fighting for. There were moments when I just wanted to give up, to commit to the void and let it swallow me whole. But then I met you. You appeared like a burst of light piercing through my monochrome world a vibrant sunrise chasing away the shadows. Suddenly, colors flooded back the brown of your eyes, the warmth of your smile, the fire in your laugh. You saved me without even trying, pulling me from the edge with your kindness and your heart. My world now revolves around you, orbiting every curve of your spirit, every beat of your pulse. You're the gravity that keeps me steady, the sun that lights my every step.
+
+Every day with you feels like a miracle. Remember our latenight talks that stretch into dawn? The way I fit perfectly in your arms, like I were made for them? You've taught me what real joy feels like not the fleeting kind, but the deep, anchoring kind that roots you in place. You've made me better, more patient, more hopeful, more alive. I cherish the little things the way you scrunch your nose, how you wait for the time too like I did just to say ily first:), the texts you send just to say you miss me. They all add up to this overwhelming love that consumes me.
+
+Wifey, promise me we'll keep nurturing this. Let's make more memories, face fears together, and never stop saying "I love you" even when we're old and wrinkled. You're my forever, my always, the light that turned my darkness into dawn. I can't imagine a life without you, and I don't want to. Here's to us, to eternity, and to every beautiful day ahead.
+
+With all my love, forever yours,
+Patpat<p>
+</div>
+<!-- Blinking Arrow -->
+<div class="absolute bottom-4 right-4 animate-blink text-white">
+<span class="iconify w-6 h-6" data-icon="pixelarticons:arrow-down"></span>
+</div>
+</div>
+<!-- Grid Items -->
+<div class="w-full max-w-4xl grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-20">
+<!-- Card 1 -->
+<div class="bg-[#2D1B36] border-4 border-[#4B2C5E] p-4 flex flex-col items-center hover:border-[#D08CFF] hover:-translate-y-2 transition-transform duration-300 shadow-lg group">
+<div class="w-full aspect-square bg-[#000000]/20 border-2 border-[#4B2C5E] mb-4 flex items-center justify-center p-2">
+<img alt="Memory 1" class="w-full h-full object-cover" id="img-card-03" src="images/july 10 2025.jpg">
+</div>  
+<h3 class="font-pixel-title text-xs text-[#FF85A2] text-center group-hover:text-white">First date</h3>
+<p class="font-pixel-body text-center text-[#FFC2D1] mt-2">July 10 2025<p>
+</div>
+<!-- Card 2 -->
+<div class="bg-[#2D1B36] border-4 border-[#4B2C5E] p-4 flex flex-col items-center hover:border-[#D08CFF] hover:-translate-y-2 transition-transform duration-300 shadow-lg group">
+<div class="w-full aspect-square bg-[#000000]/20 border-2 border-[#4B2C5E] mb-4 flex items-center justify-center p-2">
+<img alt="Memory 2" class="w-full h-full object-cover" id="img-card-04" src="images/first motmot.jpg">
+</div> 
+<h3 class="font-pixel-title text-xs text-[#FF85A2] text-center group-hover:text-white">First motmot</h3>
+<p class="font-pixel-body text-center text-[#FFC2D1] mt-2">Kain snp<p>
+</div>
+<!-- Card 3 -->
+<div class="bg-[#2D1B36] border-4 border-[#4B2C5E] p-4 flex flex-col items-center hover:border-[#D08CFF] hover:-translate-y-2 transition-transform duration-300 shadow-lg group">
+<div class="w-full aspect-square bg-[#000000]/20 border-2 border-[#4B2C5E] mb-4 flex items-center justify-center p-2">
+<img alt="Memory 3" class="w-full h-full object-cover" id="img-card-05" src="images/kain buldak.jpg">
+</div>
+<h3 class="font-pixel-title text-xs text-[#FF85A2] text-center group-hover:text-white">detdet nanaman</h3>
+<p class="font-pixel-body text-center text-[#FFC2D1] mt-2">Kain buldak<p>
+</div>
+<!-- Card 4 -->
+<div class="bg-[#2D1B36] border-4 border-[#4B2C5E] p-4 flex flex-col items-center hover:border-[#D08CFF] hover:-translate-y-2 transition-transform duration-300 shadow-lg group">
+<div class="w-full aspect-square bg-[#000000]/20 border-2 border-[#4B2C5E] mb-4 flex items-center justify-center p-2">
+<img alt="Memory" class="w h=full object-cover" id="img-card-06" src="images/RUSTYYYYYYYYYYY.jpg">
+</div>
+<div class="w-full h-full flex items-center justify-center bg-[#FF85A2]">
+<span class="iconify text-[#2D1B36] w-12 h-12" data-icon="pixelarticons:gift"></span>
+</div>
+<h3 class="font-pixel-title text-xs text-[#FF85A2] text-center group-hover:text-white">Rusty</h3>
+<p class="font-pixel-body text-center text-[#FFC2D1] mt-2">Bawal maleftout anak natin</p>
+</div>
+</div>
+<!-- Footer Decorative -->
+<div class="text-[#4B2C5E] font-pixel-title text-[10px] text-center mt-auto pb-8">
+                © Made by Pat
+            </div>
+</section>
+</main>
+<!-- Interactions -->
+<script>
+        // Elements
+        const sectionHero = document.getElementById('section-hero');
+        const sectionProposal = document.getElementById('section-proposal');
+        const sectionCelebration = document.getElementById('section-celebration');
+        
+        const startBtn = document.getElementById('start-btn');
+        const yesBtn = document.getElementById('yes-btn');
+        const noBtn = document.getElementById('no-btn');
+        const stickerPopup = document.getElementById('retry-sticker');
+        const audioBtn = document.getElementById('audio-btn');
+
+        // Logic 1: Transition Hero -> Proposal
+        startBtn.addEventListener('click', () => {
+            // Simple fade out/in effect manually
+            sectionHero.style.opacity = '0';
+            setTimeout(() => {
+                sectionHero.classList.add('hidden');
+                sectionProposal.classList.remove('hidden');
+                sectionProposal.style.opacity = '0';
+                sectionProposal.style.transition = 'opacity 0.5s ease-in';
+                
+                // Force reflow
+                void sectionProposal.offsetWidth; 
+                sectionProposal.style.opacity = '1';
+                
+                // Smooth scroll to top just in case
+                window.scrollTo(0,0);
+            }, 300);
+        });
+
+        // Logic 2: "No" Button Interaction
+        noBtn.addEventListener('click', () => {
+            // Show sticker
+            stickerPopup.classList.remove('hidden');
+            stickerPopup.classList.add('animate-shake');
+            
+            // Remove shake class after animation so it can trigger again
+            setTimeout(() => {
+                stickerPopup.classList.remove('animate-shake');
+            }, 500);
+
+            // Hide after 2 seconds
+            setTimeout(() => {
+                stickerPopup.classList.add('hidden');
+            }, 2000);
+        });
+
+        // Logic 3: "Yes" Button Interaction -> Celebration
+        yesBtn.addEventListener('click', () => {
+            sectionProposal.style.opacity = '0';
+            setTimeout(() => {
+                sectionProposal.classList.add('hidden');
+                sectionCelebration.classList.remove('hidden');
+                sectionCelebration.style.minHeight = '100vh';
+                
+                // Scroll to top
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+            }, 300);
+        });
+
+        // Audio Button Logic (Placeholder Alert)
+        let isPlaying = false;
+        audioBtn.addEventListener('click', () => {
+            isPlaying = !isPlaying;
+            const icon = audioBtn.querySelector('.iconify');
+            if(isPlaying) {
+                icon.setAttribute('data-icon', 'pixelarticons:pause');
+                audioBtn.classList.add('animate-pulse');
+                audioBtn.classList.add('border-white');
+            } else {
+                icon.setAttribute('data-icon', 'pixelarticons:music');
+                audioBtn.classList.remove('animate-pulse');
+                audioBtn.classList.remove('border-white');
+            }
+        });
+
+    </script>
+
+
+</body></html>
